@@ -11,4 +11,4 @@ Want to catch up (or meet for the first time)? I’ll be at:
 * [Hackaday Europe 2026](https://hackaday.com/tag/2026-hackaday-europe/)
 * [Open Hardware Summit 2026](https://2026.oshwa.org/)
 * ~~[Teardown 2026](https://www.crowdsupply.com/teardown/portland-2026)~~
-* Hackaday Supercon 2026 (Oct/Nov, TBA)
+* [Hackaday Supercon 2026](https://hackaday.com/tag/2026-hackaday-supercon/)

@@ -12,5 +12,5 @@ Past electronics and textile projects:
 * https://github.com/kantoniak/still-sao-though
 
 Want to catch up (or meet for the first time)? I’ll be at:
-* [Hackaday Supercon 2026](https://hackaday.com/tag/2026-hackaday-supercon/) (Nov 2026)
+* [40th Chaos Communication Congress](https://events.ccc.de/congress/2026/) (Dec 2026)
 * [Teardown 2027](https://www.crowdsupply.com/teardown/portland-2027) (Jun 2027)
